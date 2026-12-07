@@ -1,0 +1,153 @@
+.card {
+  container-type: inline-size;
+  height: 100%;
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.selected {
+  border-color: var(--color-selected);
+}
+
+/* ---- Horizontal layout (default: the two-up desktop grid and phones) ---- */
+.inner {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  min-height: 154px;
+  height: 100%;
+  padding: 10px 14px 12px 0;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  z-index: 1;
+  padding: 1px 9px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.media {
+  display: grid;
+  place-items: center;
+  padding: 18px 10px 0 14px;
+}
+
+.media img {
+  width: 100%;
+  max-width: 108px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+  letter-spacing: 0.03em;
+  line-height: 1.45;
+}
+
+.learnMore {
+  color: var(--color-link);
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 2px;
+  padding-left: 10px;
+}
+
+.price {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.note {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+/* Very narrow cards (small phones): shrink the image column. */
+@container (max-width: 340px) {
+  .inner {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+
+  .media {
+    padding-left: 10px;
+  }
+
+  .footer {
+    padding-left: 0;
+  }
+}
+
+/* ---- Vertical layout (5-up row when the builder spans the full width) ---- */
+@container (max-width: 300px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: 12px 12px 14px;
+  }
+
+  .media {
+    padding: 22px 0 10px;
+  }
+
+  .media img {
+    max-width: 120px;
+  }
+
+  .body {
+    justify-content: flex-start;
+  }
+
+  .description {
+    font-size: 0.8125rem;
+  }
+
+  .footer {
+    align-items: center;
+    margin-top: auto;
+    padding-top: 6px;
+  }
+
+  .price {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 4px;
+  }
+}

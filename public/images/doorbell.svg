@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+    <ellipse cx="100" cy="182" rx="58" ry="6" fill="#000" opacity=".08"/>
+    <path d="M38 70 C 60 60, 84 60, 100 70" stroke="#2BC4A4" stroke-width="2" opacity=".7"/>
+    <path d="M40 150 C 60 160, 84 160, 100 150" stroke="#2BC4A4" stroke-width="2" opacity=".7"/>
+    <rect x="108" y="76" width="56" height="96" rx="8" fill="#232428"/>
+    <rect x="66" y="20" width="56" height="158" rx="10" fill="#1E1F23"/>
+    
+  <circle cx="94" cy="46" r="10" fill="#0E0F12"/>
+  <circle cx="94" cy="46" r="6.2" fill="#24262C"/>
+  <circle cx="94" cy="46" r="3.4000000000000004" fill="#3A3F52"/>
+  <circle cx="91.8" cy="43.5" r="1.2" fill="#9BA6D6" opacity=".8"/>
+    <circle cx="94" cy="136" r="20" fill="#14151A" stroke="#4C2BD6" stroke-width="5"/>
+    
+  <circle cx="94" cy="136" r="6" fill="#0E0F12"/>
+  <circle cx="94" cy="136" r="3.7199999999999998" fill="#24262C"/>
+  <circle cx="94" cy="136" r="2.04" fill="#3A3F52"/>
+  <circle cx="92.68" cy="134.5" r="0.72" fill="#9BA6D6" opacity=".8"/></svg>

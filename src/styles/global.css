@@ -1,0 +1,96 @@
+:root {
+  /* Brand */
+  --color-primary: #4c2bd6;
+  --color-primary-deep: #3a1fb3;
+  --color-primary-tint: #f1edff;
+  --color-selected: #8467f0;
+  --color-link: #1d3fd8;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-text: #1b1b1f;
+  --color-text-soft: #3d3d44;
+  --color-text-muted: #55565e;
+  --color-text-subtle: #8c90a0;
+  --color-icon: #3f4048;
+  --color-rule: #c9ccd8;
+  --color-rule-strong: #46474e;
+  --color-surface-tint: #edf1fc;
+
+  /* Feedback */
+  --color-sale: #e2483d;
+  --color-success: #0f9f6e;
+  --color-shipping: #16b39a;
+
+  /* Controls */
+  --color-stepper-bg: #f0f1f4;
+  --color-stepper-bg-hover: #e1e3e9;
+  --color-stepper-disabled: #a9abb3;
+  --color-stepper-disabled-border: #d4d6dc;
+  --color-chip-border: #dcdde2;
+  --color-chip-border-hover: #a9abb3;
+  --color-chip-active: #29b89f;
+  --color-chip-active-bg: #f1fbf8;
+
+  /* Shape */
+  --radius-card: 12px;
+  --radius-panel: 16px;
+  --radius-button: 6px;
+
+  /* Builder metrics */
+  --step-inset: 15px;
+  --step-title-size: 1.4375rem;
+
+  color-scheme: light;
+  font-family: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--color-text);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --step-title-size: 1.25rem;
+  }
+}

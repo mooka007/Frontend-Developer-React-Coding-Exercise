@@ -1,0 +1,49 @@
+.price {
+  display: inline-flex;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.inline {
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stack {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+}
+
+.compare {
+  text-decoration-thickness: 1px;
+}
+
+/* Product cards: red compare-at, neutral active price. */
+.card {
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.card .compare {
+  color: var(--color-sale);
+}
+
+.card .current {
+  color: var(--color-text-soft);
+}
+
+/* Review panel: grey compare-at, brand active price. */
+.review {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.review .compare {
+  color: var(--color-text-muted);
+}
+
+.review .current {
+  color: var(--color-primary);
+  font-weight: 600;
+}

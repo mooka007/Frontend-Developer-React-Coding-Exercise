@@ -1,0 +1,51 @@
+/*
+ * ≥1200px  builder + 400px review sidebar (the desktop design)
+ * <1200px  builder on top, full-width review panel below
+ * ≤640px   phone: page title, full-bleed steps and panel
+ */
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  max-width: 1236px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+/* The design only shows the page title on phones. */
+.pageTitle {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr) 400px;
+    align-items: start;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    gap: 0;
+    padding: 0;
+  }
+
+  .pageTitle {
+    display: block;
+    margin: 0;
+    padding: 40px 16px 32px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-align: center;
+  }
+
+  .page > :global(#review) {
+    border-radius: 0;
+  }
+
+  .page section[id^='step-'] {
+    border-radius: 0;
+  }
+}

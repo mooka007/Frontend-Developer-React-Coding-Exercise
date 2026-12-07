@@ -1,0 +1,72 @@
+.stepper {
+  --size: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.sm {
+  --size: 22px;
+  gap: 12px;
+}
+
+/* On the tinted review panel the buttons sit on white. */
+.sm .button:not(:disabled) {
+  background: var(--color-white);
+}
+
+.sm .button:hover:not(:disabled) {
+  background: var(--color-stepper-bg-hover);
+}
+
+.button {
+  display: grid;
+  place-items: center;
+  width: var(--size);
+  height: var(--size);
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: var(--color-stepper-bg);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.button svg {
+  width: 12px;
+  height: 12px;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--color-stepper-bg-hover);
+}
+
+/* Disabled: outlined, washed-out — matches the "0 quantity" state in the design. */
+.button:disabled {
+  background: var(--color-white);
+  border-color: var(--color-stepper-disabled-border);
+  color: var(--color-stepper-disabled);
+  cursor: not-allowed;
+}
+
+.value {
+  min-width: 1ch;
+  text-align: center;
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.sm .value {
+  font-size: 1rem;
+}
+
+/* Bigger touch targets where there's no precise pointer. */
+@media (pointer: coarse) {
+  .stepper,
+  .sm {
+    --size: 30px;
+  }
+}

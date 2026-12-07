@@ -1,0 +1,8 @@
+.name {
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.tier {
+  color: var(--color-primary);
+}
